@@ -1,0 +1,3 @@
+Console.ReadLine();
+
+Console.WriteLine();
